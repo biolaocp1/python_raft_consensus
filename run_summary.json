@@ -1,0 +1,23 @@
+{
+  "protocol": "Raft-style replicated log",
+  "dynamic_membership": "joint consensus",
+  "minority_write_committed": false,
+  "majority_write_committed": true,
+  "final_voters": [
+    "n1",
+    "n2",
+    "n3",
+    "n4"
+  ],
+  "tests_passed": 14,
+  "randomized_failure_seeds": 20,
+  "production_ready": false,
+  "production_gaps": [
+    "durable current_term/voted_for/log WAL with fsync ordering",
+    "snapshot/install-snapshot and compaction",
+    "authenticated real RPC transport",
+    "linearizable read protocol",
+    "slow-follower backpressure",
+    "external Jepsen-style verification"
+  ]
+}
